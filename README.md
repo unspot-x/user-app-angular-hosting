@@ -16,3 +16,5 @@
 - Серверный anti-framing и реальная работа внешних calendar/SSO providers не подтверждаются локальным CSP/synthetic gate.
 
 Итоговые проверки и точные ограничения: `docs/first-delivery-report.md` в исходном репозитории и PR#1. Развёртывание кандидата не означает приёмку и не разрешает squash в `main` исходного приложения.
+
+Проверен чистый single-branch/no-tags клон main:21коммит, Git5,7МиБ, npm ci,8929тестов и production build PASS.
