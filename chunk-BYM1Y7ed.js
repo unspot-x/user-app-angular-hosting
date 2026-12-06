@@ -1,0 +1,1 @@
+var c=s=>{let n=!String(s).split(`.`)[1];return s==1&&n?`one`:`other`};var p=c;var i=c;var x=s=>{let r=String(s).split(`.`),n=r[0],o=!r[1],t=n.slice(-1),e=n.slice(-2);return o&&t==1&&e!=11?`one`:o&&t>=2&&t<=4&&(e<12||e>14)?`few`:o&&t==0||o&&t>=5&&t<=9||o&&e>=11&&e<=14?`many`:`other`};export{p as n,x as r,i as t};
