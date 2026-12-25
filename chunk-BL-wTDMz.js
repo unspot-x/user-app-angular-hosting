@@ -1,1 +1,0 @@
-var t=[{path:``,children:[{path:``,loadComponent:()=>import(`./chunk-D5QVU89l.js`).then(o=>o.DisplaysPageComponent)}],loadComponent:()=>import(`./chunk-DgxcSuRE.js`).then(o=>o.IntegrationsShellComponent)}];export{t as integrationsRoutes};
