@@ -1,0 +1,1 @@
+var a={width:`560px`,maxWidth:`100vw`,maxHeight:`100dvh`,panelClass:[`un-mat-window-panel`,`un-avatar-window-panel`],ariaModal:!0};export{a as t};

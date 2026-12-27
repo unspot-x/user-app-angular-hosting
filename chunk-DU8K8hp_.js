@@ -1,0 +1,1 @@
+function c(t,e){let r=new RegExp(`(?:"([^"]*(?:""[^"]*)*)"|([^"${e}\\r\\n]*))(${e}|\\r\\n|\\n|\\r|$)`,`y`),l=[],n=[];do{let s=r.exec(t);if(!s)return null;let[,o,i=``,u]=s;n.push(o===void 0?i:o.replaceAll(`""`,`"`)),u!==e&&(l.push(n),n=[])}while(r.lastIndex<t.length||n.length);return l}export{c as t};
