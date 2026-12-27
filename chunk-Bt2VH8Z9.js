@@ -1,0 +1,1 @@
+function o(e){return e===`remote`||e===`hybrid`||e===`office`?e:`free`}function l(e){return e?.email?.includes(`DELETED_USER`)?null:e}function i(e,n,r){return{position:!!(!n&&e.position||n&&e.position&&!e.email&&r),email:!!(n&&e.email||!n&&e.email&&!e.position&&r)}}export{l as n,o as r,i as t};
