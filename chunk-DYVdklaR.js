@@ -1,0 +1,1 @@
+var n=`en`;var e={};var o={locale:`en`,translations:e};export{o as default,n as locale,e as translations};
