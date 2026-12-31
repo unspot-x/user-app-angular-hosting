@@ -5,17 +5,19 @@
     <!-- Config is fetched by the same-origin external entry module before Angular starts.
          The entry then adds the connect-src policy from validated deployment origins.
          Keep default-src/connect-src out of this initial policy: later policies intersect.
+         The check of a person (Cloudflare) is allowed here for the deployments with a key: without it
+         the policy of the entry forbids it again.
          Inline styles support Angular/CDK and Cropper; inline scripts remain forbidden. -->
-    <meta http-equiv="Content-Security-Policy" content="script-src 'self'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self'; object-src 'none'; base-uri 'self'; frame-src 'none'; worker-src 'none'; media-src 'none'; manifest-src 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types angular dompurify dompurify#markdown cropperjs">
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self'; object-src 'none'; base-uri 'self'; frame-src https://challenges.cloudflare.com; worker-src 'none'; media-src 'none'; manifest-src 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types angular dompurify dompurify#markdown cropperjs turnstile">
     <title>UnSpot</title>
     <base href="/user-app-angular-hosting/">
     <script src="assets/theme-boot.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="no-referrer">
     <link rel="icon" href="assets/unspot-inverse-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles-SQ5X4PTU.css"></head>
+  <link rel="stylesheet" href="styles-W3TV7UX7.css"></head>
   <body style="background-color: var(--un-local-page-background, #fff)">
     <un-root></un-root>
     <noscript>Для работы UnSpot включите JavaScript. Enable JavaScript to use UnSpot.</noscript>
-  <link rel="modulepreload" href="chunk-mMbd8Ptk.js"><link rel="modulepreload" href="chunk-B9egllKl.js"><link rel="modulepreload" href="chunk-DarCEgGK.js"><link rel="modulepreload" href="chunk-CxXJ8zpf.js"><link rel="modulepreload" href="chunk-Byv-33uM.js"><link rel="modulepreload" href="chunk-Dvn8_afP.js"><link rel="modulepreload" href="chunk-lhUU_BA3.js"><script src="polyfills-W2DLOD34.js" type="module"></script><script src="main-YNFXWHP7.js" type="module"></script></body>
+  <link rel="modulepreload" href="chunk--ms9wh_c.js"><link rel="modulepreload" href="chunk-B9egllKl.js"><link rel="modulepreload" href="chunk-DarCEgGK.js"><link rel="modulepreload" href="chunk-CxXJ8zpf.js"><link rel="modulepreload" href="chunk-Byv-33uM.js"><link rel="modulepreload" href="chunk-Dvn8_afP.js"><link rel="modulepreload" href="chunk-KYM5vcXR.js"><script src="polyfills-W2DLOD34.js" type="module"></script><script src="main-PVHOOXIR.js" type="module"></script></body>
 </html>
