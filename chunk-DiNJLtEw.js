@@ -1,0 +1,1 @@
+import{Zn as io}from"./chunk-BPYJwuy2.js";var n=(()=>{class e{_listeners=[];notify(t,r){for(let o of this._listeners)o(t,r)}listen(t){return this._listeners.push(t),()=>{this._listeners=this._listeners.filter(r=>t!==r)}}ngOnDestroy(){this._listeners=[]}static ɵfac=function(r){return new(r||e)};static ɵprov=io({token:e,factory:e.ɵfac})}return e})();export{n as t};
