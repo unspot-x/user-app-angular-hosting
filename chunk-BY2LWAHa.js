@@ -1,0 +1,1 @@
+import{t as B}from"./chunk-BcZSWFRu.js";import{o as Se}from"./chunk-v2cwx43C.js";import{Gr as tc,Gt as T,er as gt}from"./chunk-Dtt4njy-.js";function c(){let n=T(B),a=T(Se),i=gt(()=>n.key()?n.currentAdmission():null);return tc(()=>{i()?.settings.officesEnabled===!1&&a.navigateByUrl(`/`,{replaceUrl:!0})}),gt(()=>{let t=i();return t?.settings.officesEnabled?t:null})}export{c as t};

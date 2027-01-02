@@ -1,1 +1,0 @@
-import{r as A}from"./chunk-BPYJwuy2.js";var e=new A(`MY_BOOKINGS_ENTRY_HOST`,{providedIn:`root`,factory:()=>null});var t=new A(`SCHEDULE_BROWSER_TIMEZONE`,{providedIn:`root`,factory:()=>()=>Intl.DateTimeFormat().resolvedOptions().timeZone});var i=new A(`MY_BOOKINGS_ADMISSION`,{providedIn:`root`,factory:()=>null});export{i as n,t as r,e as t};

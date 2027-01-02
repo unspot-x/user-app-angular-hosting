@@ -1,1 +1,0 @@
-function l(t,r){if(typeof t!=`string`||!t||t.startsWith(`//`)||t.includes(`\\`))return null;try{let n=new URL(t,r);return n.protocol===`https:`&&n.origin===r&&!n.username&&!n.password&&!n.search&&!n.hash?n.href:null}catch{return null}}export{l as t};
